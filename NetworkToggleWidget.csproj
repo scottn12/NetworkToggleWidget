@@ -1,0 +1,27 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <UseWindowsForms>true</UseWindowsForms>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+    <ApplicationIcon>assets\ethernet.ico</ApplicationIcon>
+    <AssemblyName>NetworkToggleWidget</AssemblyName>
+    <RootNamespace>NetworkToggleWidget</RootNamespace>
+    <PublishSingleFile>true</PublishSingleFile>
+    <SelfContained>false</SelfContained>
+    <RuntimeIdentifier>win-x64</RuntimeIdentifier>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <None Include="assets\ethernet.ico" CopyToOutputDirectory="PreserveNewest" />
+    <None Include="assets\wifi.ico" CopyToOutputDirectory="PreserveNewest" />
+    <None Include="assets\switch.ico" CopyToOutputDirectory="PreserveNewest" />
+    <EmbeddedResource Include="assets\ethernet.ico" LogicalName="NetworkToggleWidget.assets.ethernet.ico" />
+    <EmbeddedResource Include="assets\wifi.ico" LogicalName="NetworkToggleWidget.assets.wifi.ico" />
+    <EmbeddedResource Include="assets\switch.ico" LogicalName="NetworkToggleWidget.assets.switch.ico" />
+  </ItemGroup>
+
+</Project>
